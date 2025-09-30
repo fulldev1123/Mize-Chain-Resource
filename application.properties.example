@@ -1,0 +1,10 @@
+
+# Get your free API key from: https://openexchangerates.org/
+openexchangerates.api.key=74e701067d02443e93eb23950b934b6f
+openexchangerates.api.url=https://openexchangerates.org/api/latest.json
+
+# Storage Configuration
+storage.memory.expiration.hours=1
+storage.file.expiration.hours=4
+storage.file.path=exchange-rates.json
+
